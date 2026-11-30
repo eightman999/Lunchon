@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # ランチョン (lunchon)
 
 A photo-sharing social app for school lunches, called Lunchon.
@@ -38,3 +40,7 @@ quasar build
 
 ### Customize the configuration
 See [Configuring quasar.config.js](https://v2.quasar.dev/quasar-cli-vite/quasar-config-js).
+
+---
+
+Support this work: [GitHub Sponsors](https://github.com/sponsors/eightman999)
